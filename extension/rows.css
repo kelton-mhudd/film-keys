@@ -1,0 +1,10 @@
+/* Shows notes, shows personnel and hides filtered-out plays in the site's own play list. */
+td[data-fk]::after,
+td[data-fk-pers]::after {
+  display: block;
+  margin-top: 4px;
+  font: 600 11px/1.3 system-ui, sans-serif;
+}
+td[data-fk]::after { content: attr(data-fk); color: #e2b85a; }
+td[data-fk-pers]::after { content: attr(data-fk-pers); color: #a5a5a5; }
+tr[data-fk-hide] { display: none; }
